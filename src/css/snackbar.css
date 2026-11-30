@@ -1,0 +1,58 @@
+
+/* Genel sayfa */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5ff00;
+    color: #2e2f42;
+    padding: 40px 20px;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 360px;
+    margin: 40px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Gecikme inputu */
+input[type='number'] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #808080;
+    border-radius: 4px;
+}
+
+/* Radio alanı */
+fieldset {
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+    border: 1px solid #808080;
+    border-radius: 4px;
+}
+
+legend {
+    padding: 0 6px;
+}
+
+/* Form butonu */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4e75ff;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6c8cff;
+}
